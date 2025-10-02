@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+body {
+  font-size: 16px;
+  line-height: 1.5px;
+  font-family: "Courier New", Courier, monospace;
+  color: whitesmoke;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  grid-template-rows: 100px 1fr 100px;
+  grid-template-areas:
+    "h h h"
+    " n c s"
+    " n f f";
+}
+header,
+nav,
+aside,
+main,
+footer {
+  background-color: steelblue;
+  border: 1px solid white;
+  padding: 10px;
+}
+header {
+  grid-area: h;
+}
+nav {
+  grid-area: n;
+}
+aside {
+  grid-area: s;
+}
+
+main {
+  grid-area: c;
+}
+footer {
+  grid-area: f;
+}
